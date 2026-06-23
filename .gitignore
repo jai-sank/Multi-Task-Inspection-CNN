@@ -1,0 +1,5 @@
+.config/
+sample_data/
+kaggle_dataset/
+*.pth
+*.zip
